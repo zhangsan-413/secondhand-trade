@@ -10,7 +10,7 @@
 | user | A同学 | 用户、权限、个人中心 |
 | goods | B同学 | 商品、分类 |
 | search | C同学 | ES 检索 |
-| trade | D同学 | 订单、收藏 |
+| trade | D同学 | 订单、收藏 | 
 
 ## 开发任务明细（每人只动自己包下的 ServiceImpl）
 
