@@ -16,7 +16,7 @@
 
 > 红线：`com.secondhand.common` 四人共用，谁都不要私改，需要加东西组内商量。
 
-### A同学 — `com.secondhand.user`（用户、权限）
+### A同学 — `com.secondhand.user`（用户、权限） 
 
 文件：`user/service/impl/UserServiceImpl.java`
 
